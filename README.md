@@ -101,7 +101,7 @@ breakdowns.
 repository and update the image path below.
 
 ``` markdown
-![Amazon Ecommerce Analysis](Amazon_Ecommerce.png)
+![Amazon E-Commerce Sales and Returns Dashboard](Amazon_Ecommerce.png)
 ```
 
 ## Repository Contents
