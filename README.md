@@ -101,7 +101,7 @@ breakdowns.
 repository and update the image path below.
 
 ``` markdown
-![Amazon E-Commerce Dashboard](images/amazon-dashboard.png)
+![Amazon E-Commerce Dashboard](Amazon_Ecommerce.png)
 ```
 
 ## Repository Contents
